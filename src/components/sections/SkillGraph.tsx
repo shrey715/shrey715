@@ -28,7 +28,7 @@ interface GNode extends SimulationNodeDatum {
 }
 type GLink = SimulationLinkDatum<GNode> & { source: string | GNode; target: string | GNode };
 
-const H = 620;
+const H = 760;
 // Where each domain's projects gather (fractions of width / height).
 const ANCHOR: Record<Domain, [number, number]> = {
   ai: [0.3, 0.32],

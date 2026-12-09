@@ -30,7 +30,10 @@ interface ProjectsTeaserProps {
 const SPANS = ['lg:col-span-7', 'lg:col-span-5', 'lg:col-span-4', 'lg:col-span-4', 'lg:col-span-4', 'lg:col-span-12'];
 
 export default function ProjectsTeaser({ projects }: ProjectsTeaserProps) {
-  const featured = projects.filter((p) => p.featured);
+  // Gallery order is set by featuredRank, independent of the archive's order.
+  const featured = projects
+    .filter((p) => p.featured)
+    .sort((a, b) => (a.featuredRank ?? Infinity) - (b.featuredRank ?? Infinity));
 
   return (
     <div id="projects" data-sheet="PROJECTS" data-specimen="chip">
@@ -39,7 +42,7 @@ export default function ProjectsTeaser({ projects }: ProjectsTeaserProps) {
       {/* Below lg: the composed grid — pinned horizontal scroll is a desktop move. */}
       <Section className="lg:hidden">
         <Container>
-          <SectionHeader index="04" kicker="SELECTED" title="PROJECTS" className="mb-10" />
+          <SectionHeader index="05" kicker="SELECTED" title="PROJECTS" className="mb-10" />
           <ViewAllButton className="mb-12" />
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {featured.map((project, i) => (
@@ -121,7 +124,7 @@ function PinnedGallery({ projects, total }: { projects: Project[]; total: number
         <RegistrationMarks />
 
         <Container className="pt-20 xl:pt-24 flex items-end justify-between gap-8">
-          <SectionHeader index="04" kicker="SELECTED" title="PROJECTS" className="flex-1 min-w-0" />
+          <SectionHeader index="05" kicker="SELECTED" title="PROJECTS" className="flex-1 min-w-0" />
           <div className="flex flex-col items-end gap-5 pb-3 shrink-0">
             <span className="font-mono-label text-[11px] text-ink/50 tabular-nums">
               <span className="text-accent">{String(active + 1).padStart(2, '0')}</span>

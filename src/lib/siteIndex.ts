@@ -9,21 +9,23 @@ import { getLatestPush, type LatestPush } from './github';
 export interface SiteIndex {
   projects: { slug: string; title: string; year?: string }[];
   posts: { slug: string; title: string; date: string }[];
-  counts: { roles: number; tools: number; domains: number; projects: number; posts: number };
+  counts: { roles: number; tools: number; domains: number; projects: number; posts: number; courses: number; tracks: number };
   latestPush: LatestPush | null;
 }
 
 export async function getSiteIndex(): Promise<SiteIndex> {
   const data = path.join(process.cwd(), 'src/data');
-  const [projects, posts, skillsRaw, expRaw, latestPush] = await Promise.all([
+  const [projects, posts, skillsRaw, expRaw, courseRaw, latestPush] = await Promise.all([
     getProjects(),
     getAllPosts(),
     fs.readFile(path.join(data, 'skills.json'), 'utf-8'),
     fs.readFile(path.join(data, 'experience.json'), 'utf-8'),
+    fs.readFile(path.join(data, 'coursework.json'), 'utf-8'),
     getLatestPush(),
   ]);
   const skills: { categories: { skills: string[] }[] } = JSON.parse(skillsRaw);
   const exp: { workExperience: unknown[]; leadership: unknown[] } = JSON.parse(expRaw);
+  const courses: { courses: unknown[]; tracks: unknown[] } = JSON.parse(courseRaw);
 
   return {
     projects: projects.map((p) => ({ slug: p.slug, title: p.title, year: p.year })),
@@ -34,6 +36,8 @@ export async function getSiteIndex(): Promise<SiteIndex> {
       domains: skills.categories.length,
       projects: projects.length,
       posts: posts.length,
+      courses: courses.courses.length,
+      tracks: courses.tracks.length,
     },
     latestPush,
   };

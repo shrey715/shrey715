@@ -39,6 +39,12 @@ const NAV_ITEMS: NavItem[] = [
     blurb: (c) => `${c.tools}+ tools across ${c.domains} domains, mapped to the projects that use them.`,
   },
   {
+    type: 'section',
+    label: 'Coursework',
+    id: 'coursework',
+    blurb: (c) => `${c.courses} courses across ${c.tracks} tracks, linked to the work they produced.`,
+  },
+  {
     type: 'route',
     label: 'Projects',
     href: '/projects',

@@ -56,7 +56,7 @@ export default function CommandPalette({ index }: { index: Pick<SiteIndex, 'proj
     const go = (href: string) => () => router.push(href);
     const ext = (href: string) => () => window.open(href, '_blank', 'noopener,noreferrer');
     return [
-      ...(['about', 'experience', 'skills', 'projects', 'contact'] as const).map((id) => ({
+      ...(['about', 'experience', 'skills', 'coursework', 'projects', 'contact'] as const).map((id) => ({
         id: `s:${id}`,
         group: 'SECTIONS' as const,
         label: id === 'projects' ? 'Featured projects' : id[0].toUpperCase() + id.slice(1),

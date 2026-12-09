@@ -1,5 +1,72 @@
 [
   {
+    "id": "project-19",
+    "title": "openajazz",
+    "description": "Unofficial control for AJAZZ mechanical keyboards, with no Windows app needed. The vendor's HID protocol was reverse engineered from its Windows driver and covers lighting effects, per-key RGB, key remaps, macros, music-synced lighting, sleep and battery, over the USB cable or the 2.4G dongle. Ships as a CLI, a full-screen TUI, a desktop app (Flatpak and AppImage) and a WebHID web app that runs in the browser with nothing to install. It only sends the settings packets the official app sends and never touches firmware.",
+    "tech": [
+      "Python",
+      "Reverse Engineering",
+      "HID",
+      "WebHID",
+      "TUI",
+      "Linux"
+    ],
+    "link": "https://github.com/shrey715/openajazz",
+    "year": "2026",
+    "featured": true,
+    "featuredRank": 5,
+    "deployment_link": "https://openajazz.vercel.app"
+  },
+  {
+    "id": "project-20",
+    "title": "Kept",
+    "description": "Next-best-action system for bank collections, built as a team for the CIBC Collections Hackathon. It unifies 31 tables from five systems into one golden record per customer (3.8M source keys resolved to 1.05M IDs at 99.3% precision), redacts 785K notes and calls before any model sees them, and extracts hardship and promises from free text with a local LLM. Actions are ranked with safety rules first, then an uplift model, then a promise sized to the customer's payday. A plain-English Ask layer answers questions with cited SQL, and a person releases every action, logged in a hash-chained audit trail.",
+    "tech": [
+      "Python",
+      "LightGBM",
+      "LLM",
+      "DuckDB",
+      "dbt",
+      "FastAPI",
+      "Next.js"
+    ],
+    "link": "https://github.com/shrey715/kept",
+    "year": "2026",
+    "featured": true,
+    "featuredRank": 6
+  },
+  {
+    "id": "project-21",
+    "title": "Ekta Kapoor-ifier",
+    "description": "Hackathon toy that turns a boring life event into a prime-time Hindi TV-serial monologue. Sarvam-105B writes five to seven escalating lines, each tagged with a delivery (whisper, sob, angry), Bulbul v3 voices each one with its own pace, and every dhum, drone and tanpura note is synthesized live with the Web Audio API, all under a pencil-sketch comic UI.",
+    "tech": [
+      "TypeScript",
+      "Next.js",
+      "LLM",
+      "Text-to-Speech",
+      "Web Audio"
+    ],
+    "link": "https://github.com/shrey715/ekta-kapoor-ifier",
+    "year": "2026",
+    "featured": false,
+    "deployment_link": "https://ekta-kapoored.vercel.app"
+  },
+  {
+    "id": "project-22",
+    "title": "Shiori",
+    "description": "Controlled comparison of plain bi-encoder retrieval against cross-encoder re-ranking for RAG, over the 106-page ICC Men's T20 World Cup 2026 playing conditions and 40 graded questions in four difficulty tiers. Re-ranking lifts MRR@10 from 0.53 to 0.65 with MiniLM and helps most on trap and cross-reference questions, at 3.2× the latency. Answers come from Qwen3-32B (AWQ) on vLLM, tensor-parallel over four RTX 2080 Ti GPUs, with a blind second grader to check the grading.",
+    "tech": [
+      "Python",
+      "RAG",
+      "Information Retrieval",
+      "vLLM",
+      "FAISS"
+    ],
+    "link": "https://github.com/shrey715/shiori",
+    "year": "2026",
+    "featured": false
+  },
+  {
     "id": "project-17",
     "title": "Indic Language Models",
     "description": "Two fully independent, from-scratch decoder-only Transformer language models for Hindi and Nepali, built across three phases: data pipeline + tokenizer, pretraining + evaluation, and reasoning finetuning + attention analysis. No shared data, vocabulary, or weights between the two languages, and no pretrained models, tokenizers, or HuggingFace transformers classes anywhere; positional embeddings, multi-head attention, and causal masking are all implemented from scratch. Includes a custom BPE tokenizer swept across 5 vocab sizes, a KenLM-based perplexity filter for corpus cleaning, and a synthetic reasoning dataset generator for finetuning.",
@@ -11,7 +78,23 @@
     ],
     "link": "https://github.com/shrey715/indic-language-model",
     "year": "2026",
-    "featured": true
+    "featured": true,
+    "featuredRank": 2
+  },
+  {
+    "id": "project-23",
+    "title": "terch",
+    "description": "Keyboard-driven meta-search in the terminal, published on PyPI. One full-screen Textual TUI queries Google, DuckDuckGo, Bing, Brave or SearXNG through pluggable providers, with a live preview pane, multi-select to open several links at once, local fuzzy filtering, pagination, history-aware suggestions, a result cache and Markdown/JSON export. Works with zero setup by falling back to DuckDuckGo.",
+    "tech": [
+      "Python",
+      "Textual",
+      "TUI",
+      "CLI"
+    ],
+    "link": "https://github.com/shrey715/search_cli",
+    "year": "2026",
+    "featured": false,
+    "deployment_link": "https://pypi.org/project/terch/"
   },
   {
     "id": "project-16",
@@ -23,7 +106,8 @@
     ],
     "link": "https://github.com/shrey715/natsuki",
     "year": "2026",
-    "featured": true
+    "featured": true,
+    "featuredRank": 3
   },
   {
     "id": "project-15",
@@ -38,7 +122,8 @@
     ],
     "link": "https://github.com/shrey715/apollo",
     "year": "2026",
-    "featured": true
+    "featured": true,
+    "featuredRank": 4
   },
   {
     "id": "project-13",
@@ -53,7 +138,8 @@
     ],
     "link": "https://github.com/shrey715/pairs-trader",
     "year": "2026",
-    "featured": true
+    "featured": true,
+    "featuredRank": 7
   },
   {
     "id": "project-12",
@@ -96,7 +182,48 @@
     ],
     "link": "https://github.com/shrey715/cuffka",
     "year": "2026",
-    "featured": true
+    "featured": true,
+    "featuredRank": 1
+  },
+  {
+    "id": "project-27",
+    "title": "KAppMan",
+    "description": "KDE-native AppImage manager in Python and PyQt6. It watches a folder and integrates any AppImage dropped into it, writing XDG-compliant desktop entries, and switches themes live between bundled Catppuccin and Breeze themes or any .qss file you add.",
+    "tech": [
+      "Python",
+      "PyQt6",
+      "Linux",
+      "KDE"
+    ],
+    "link": "https://github.com/shrey715/KAppMan",
+    "year": "2026",
+    "featured": false
+  },
+  {
+    "id": "project-26",
+    "title": "Mess MCP",
+    "description": "Model Context Protocol server for the IIIT Hyderabad mess portal, so AI assistants can read menus, capacities and meal rates, change registrations (cancel, skip, register), apply for extras and file feedback, plus built-in prompts for weekly meal planning and bill analysis. Built on the official MCP SDK over stdio.",
+    "tech": [
+      "Python",
+      "MCP",
+      "LLM"
+    ],
+    "link": "https://github.com/shrey715/mess-mcp",
+    "year": "2026",
+    "featured": false
+  },
+  {
+    "id": "project-28",
+    "title": "Digit Sum Predictor",
+    "description": "Predicts the sum of the digits in an image of four handwritten digits, trained with only the sum as a label. An MNIST tagger supplies per-digit pseudo-labels, and a unified CRNN with attention decoding and a differentiable sum head reaches 99.93% accuracy, against 80.5% for a reconstruction autoencoder and 88.4% for an attention CRNN alone.",
+    "tech": [
+      "PyTorch",
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "link": "https://github.com/shrey715/digit-sum-predictor",
+    "year": "2026",
+    "featured": false
   },
   {
     "id": "project-18",
@@ -110,6 +237,21 @@
     ],
     "link": "https://github.com/shrey715/tether",
     "year": "2025"
+  },
+  {
+    "id": "project-29",
+    "title": "Polybase MCP",
+    "description": "Read-only Model Context Protocol server that gives AI assistants one adapter over PostgreSQL, Supabase and MongoDB (Atlas included); only SELECT and find queries get through. It serves streamable HTTP for Claude Desktop and VS Code, and ships as a multi-stage Docker image that runs as a non-root user.",
+    "tech": [
+      "Python",
+      "MCP",
+      "PostgreSQL",
+      "MongoDB",
+      "Docker"
+    ],
+    "link": "https://github.com/shrey715/polybase-mcp",
+    "year": "2025",
+    "featured": false
   },
   {
     "id": "project-1",
@@ -128,13 +270,15 @@
   {
     "id": "project-14",
     "title": "Saathi",
-    "description": "Multi-agent AI mental wellness companion: an active-listening agent for empathetic conversation, a guided-coping agent for mindfulness techniques, and a multi-disciplinary advisory agent for holistic insight. Adds guided journaling and a crisis-mode escalation flow on top of a full-stack Next.js app.",
+    "description": "AI mental wellness companion that won Most Impactful at HackIIIT 2025. A Next.js client talks to a FastAPI service where an LLM classifier routes each conversation through a LangGraph multi-agent system (guided coping, crisis support, behavioral health, wellness), with replies grounded in a resource corpus retrieved from Postgres with pgvector. Adds journaling with per-entry mood tags, mood tracking, mood-aware book recommendations and community posts, and the whole stack comes up with one docker compose command.",
     "tech": [
       "TypeScript",
       "Next.js",
       "Python",
+      "FastAPI",
+      "LangGraph",
       "Multi-Agent",
-      "LLM"
+      "RAG"
     ],
     "link": "https://github.com/shrey715/saathi",
     "year": "2025",
@@ -144,13 +288,13 @@
   {
     "id": "project-2",
     "title": "shAI",
-    "description": "CLI tool that translates natural language queries into safe, executable bash commands using local LLM inference with Ollama (CodeLlama model). Features query validation, command safety checks, detailed execution results, and error reporting—all running locally without external API calls.",
+    "description": "Shell assistant CLI that turns natural language into shell commands, multi-step tasks included, checks them for safety and asks before running anything (read-only commands like ls skip the prompt). There's no agent framework: every agent is a plain Python function over a small model-agnostic LLM interface, so it runs locally on Ollama or against Mistral or any OpenAI-compatible API, switched with one command. It refuses chit-chat and code-writing requests, keeps a local history, and installs as a global command via pipx with tab completion.",
     "tech": [
       "Python",
       "Shell",
       "LLM",
       "Ollama",
-      "CodeLlama"
+      "CLI"
     ],
     "link": "https://github.com/shrey715/shAI",
     "year": "2025",
@@ -168,7 +312,8 @@
     ],
     "link": "https://github.com/shrey715/aisha",
     "year": "2025",
-    "featured": true
+    "featured": true,
+    "featuredRank": 8
   },
   {
     "id": "project-4",
@@ -226,13 +371,13 @@
   {
     "id": "project-7",
     "title": "Y2K Video Editor",
-    "description": "Web-based video editor application built with Flask backend and frontend interface. Features video editing capabilities using MoviePy and OpenCV for video processing, Flask-SQLAlchemy for database management, JWT authentication, CORS support for cross-origin requests, and SSL support for secure connections. Developed as a semester project with focus on multimedia processing.",
+    "description": "Web video editor first built for the Introduction to Software Systems course in Spring 2024, and since rewritten: a SvelteKit 5 + TypeScript frontend over a FastAPI backend, with moviepy, FFmpeg and OpenCV doing the video processing and SQLAlchemy for storage.",
     "tech": [
+      "Svelte",
+      "TypeScript",
       "Python",
-      "Flask",
-      "OpenCV",
-      "HTML",
-      "CSS"
+      "FastAPI",
+      "OpenCV"
     ],
     "link": "https://github.com/shrey715/project-y2k",
     "year": "2024",

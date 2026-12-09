@@ -1,0 +1,229 @@
+{
+  "program": {
+    "degree": "B.Tech CS + MS by Research",
+    "field": "Computational Natural Sciences",
+    "school": "IIIT Hyderabad"
+  },
+  "semesters": [
+    {
+      "id": "M23",
+      "label": "Monsoon 2023",
+      "short": "MON '23"
+    },
+    {
+      "id": "S24",
+      "label": "Spring 2024",
+      "short": "SPR '24"
+    },
+    {
+      "id": "M24",
+      "label": "Monsoon 2024",
+      "short": "MON '24"
+    },
+    {
+      "id": "S25",
+      "label": "Spring 2025",
+      "short": "SPR '25"
+    },
+    {
+      "id": "M25",
+      "label": "Monsoon 2025",
+      "short": "MON '25"
+    },
+    {
+      "id": "S26",
+      "label": "Spring 2026",
+      "short": "SPR '26"
+    },
+    {
+      "id": "M26",
+      "label": "Monsoon 2026",
+      "short": "MON '26",
+      "inProgress": true
+    }
+  ],
+  "tracks": [
+    {
+      "id": "systems",
+      "title": "Systems"
+    },
+    {
+      "id": "ai",
+      "title": "AI / ML"
+    },
+    {
+      "id": "cs",
+      "title": "CS Core"
+    }
+  ],
+  "courses": [
+    {
+      "code": "CS0.101",
+      "name": "Computer Programming",
+      "semester": "M23",
+      "track": "systems",
+      "work": [
+        {
+          "label": "Snake Game",
+          "slug": "snake-game"
+        }
+      ]
+    },
+    {
+      "code": "EC2.101",
+      "name": "Digital Systems and Microcontrollers",
+      "semester": "M23",
+      "track": "systems"
+    },
+    {
+      "code": "CS2.201",
+      "name": "Computer Systems Organization",
+      "semester": "S25",
+      "track": "systems",
+      "work": [
+        {
+          "label": "Course repo",
+          "href": "https://github.com/shrey715/computer_systems_organization"
+        }
+      ]
+    },
+    {
+      "code": "CS3.301",
+      "name": "Operating Systems and Networks",
+      "semester": "M25",
+      "track": "systems",
+      "work": [
+        {
+          "label": "Docs++",
+          "slug": "network-file-system-docs"
+        },
+        {
+          "label": "AIshA",
+          "slug": "aisha"
+        },
+        {
+          "label": "Tether",
+          "slug": "tether"
+        }
+      ]
+    },
+    {
+      "code": "CS3.401",
+      "name": "Distributed Systems",
+      "semester": "S26",
+      "track": "systems",
+      "work": [
+        {
+          "label": "Cuffka",
+          "slug": "cuffka-kafka-with-raft"
+        },
+        {
+          "label": "gRPC",
+          "href": "https://github.com/shrey715/gRPC"
+        }
+      ]
+    },
+    {
+      "code": "CS3.402",
+      "name": "Advanced Computer Networks",
+      "semester": "M26",
+      "track": "systems"
+    },
+    {
+      "code": "CS1.201",
+      "name": "Data Structures and Algorithms",
+      "semester": "S24",
+      "track": "cs"
+    },
+    {
+      "code": "CS6.201",
+      "name": "Introduction to Software Systems",
+      "semester": "S24",
+      "track": "cs",
+      "work": [
+        {
+          "label": "Y2K Video Editor",
+          "slug": "y2k-video-editor"
+        }
+      ]
+    },
+    {
+      "code": "CS1.302",
+      "name": "Automata Theory",
+      "semester": "M24",
+      "track": "cs"
+    },
+    {
+      "code": "CS1.301",
+      "name": "Algorithm Analysis and Design",
+      "semester": "M24",
+      "track": "cs"
+    },
+    {
+      "code": "CS4.301",
+      "name": "Data and Applications",
+      "semester": "M24",
+      "track": "cs"
+    },
+    {
+      "code": "CS6.301",
+      "name": "Design and Analysis of Software Systems",
+      "semester": "S25",
+      "track": "cs",
+      "work": [
+        {
+          "label": "Diet Manager",
+          "slug": "diet-manager"
+        }
+      ]
+    },
+    {
+      "code": "CS7.301",
+      "name": "Machine, Data and Learning",
+      "semester": "S25",
+      "track": "ai"
+    },
+    {
+      "code": "CS7.403",
+      "name": "Statistical Methods in AI",
+      "semester": "M25",
+      "track": "ai"
+    },
+    {
+      "code": "SC4.411",
+      "name": "Machine Learning for Natural Sciences",
+      "semester": "S26",
+      "track": "ai"
+    },
+    {
+      "code": "CL3.410",
+      "name": "Language Models and Agents",
+      "semester": "M26",
+      "track": "ai",
+      "work": [
+        {
+          "label": "Indic LMs",
+          "slug": "indic-language-models"
+        }
+      ]
+    },
+    {
+      "code": "MA5.101",
+      "name": "Discrete Structures",
+      "semester": "M23",
+      "track": "cs"
+    },
+    {
+      "code": "MA2.101",
+      "name": "Linear Algebra",
+      "semester": "S24",
+      "track": "ai"
+    },
+    {
+      "code": "MA6.102",
+      "name": "Probability and Random Processes",
+      "semester": "M24",
+      "track": "ai"
+    }
+  ]
+}

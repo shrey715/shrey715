@@ -143,15 +143,15 @@
   },
   {
     "id": "project-12",
-    "title": "StockSeqCompare",
-    "description": "Head-to-head benchmark of six PyTorch sequence architectures — LSTM, GRU, Transformer, BiLSTM, LSTM+Attention, CNN-LSTM — on next-day stock return prediction. A naive OHLCV baseline isolates raw architecture performance, while a second causal, look-ahead-free feature-engineered pipeline backtests each model as a long/short strategy against buy-and-hold.",
+    "title": "nextbar",
+    "description": "Can sequence models predict tomorrow's stock return? A walk-forward benchmark of six PyTorch architectures — LSTM, GRU, Transformer, BiLSTM, LSTM+Attention, CNN-LSTM — across six tickers, eight test years and three seeds, with trading costs and bootstrap confidence intervals. None of them beat buy-and-hold, and the write-up shows why a single lucky run can suggest otherwise.",
     "tech": [
       "Python",
       "PyTorch",
       "Time Series",
       "Deep Learning"
     ],
-    "link": "https://github.com/shrey715/StockSeqCompare",
+    "link": "https://github.com/shrey715/nextbar",
     "year": "2026",
     "featured": false
   },

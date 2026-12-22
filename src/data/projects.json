@@ -144,7 +144,7 @@
   {
     "id": "project-12",
     "title": "nextbar",
-    "description": "Can sequence models predict tomorrow's stock return? A walk-forward benchmark of six PyTorch architectures — LSTM, GRU, Transformer, BiLSTM, LSTM+Attention, CNN-LSTM — across six tickers, eight test years and three seeds, with trading costs and bootstrap confidence intervals. None of them beat buy-and-hold, and the write-up shows why a single lucky run can suggest otherwise.",
+    "description": "What can a model learn about a stock's next trading day? Sixteen models — nine neural networks from LSTM to PatchTST, LightGBM, a pretrained forecaster and five baselines — trained on 62 pooled US stocks, with pre- and post-COVID data kept strictly apart and settings frozen before the final test. Volatility turned out to be forecastable and most networks beat the standard HAR model, but none beat a linear regression on the same inputs, and no model reliably picked winners.",
     "tech": [
       "Python",
       "PyTorch",

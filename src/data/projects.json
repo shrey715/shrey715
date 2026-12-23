@@ -1,5 +1,23 @@
 [
   {
+    "id": "project-30",
+    "title": "quick-ricer",
+    "description": "Design and preview Quickshell widgets for Linux desktops with nothing to install. A browser editor runs real QML through Qt compiled to WebAssembly, with stand-ins for Quickshell's modules, so the battery, music, network and notifications can be changed to see how a widget reacts. Commands a config tries to run are listed and blocked. It comes with a library of 18 original widgets, a VS Code extension that previews beside the code, and an MCP server that lets AI agents design, preview and test widgets.",
+    "tech": [
+      "TypeScript",
+      "React",
+      "QML",
+      "WebAssembly",
+      "Python",
+      "MCP",
+      "Linux"
+    ],
+    "link": "https://github.com/quick-ricer/quick-ricer",
+    "year": "2026",
+    "featured": false,
+    "deployment_link": "https://quick-ricer.vercel.app"
+  },
+  {
     "id": "project-19",
     "title": "openajazz",
     "description": "Unofficial control for AJAZZ mechanical keyboards, with no Windows app needed. The vendor's HID protocol was reverse engineered from its Windows driver and covers lighting effects, per-key RGB, key remaps, macros, music-synced lighting, sleep and battery, over the USB cable or the 2.4G dongle. Ships as a CLI, a full-screen TUI, a desktop app (Flatpak and AppImage) and a WebHID web app that runs in the browser with nothing to install. It only sends the settings packets the official app sends and never touches firmware.",

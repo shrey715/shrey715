@@ -23,6 +23,8 @@ export interface Project {
     title: string;
     description: string;
     tech: string[];
+    /** Shown as the project's domains instead of the ones its tags point at. */
+    domains?: string[];
     link: string;
     image?: string;
     featured?: boolean;

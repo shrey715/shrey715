@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { ArrowLeft, ArrowRight, ArrowUpRight, ExternalLink } from 'lucide-react';
 import { FaGithub } from 'react-icons/fa';
 import { getProjects, getProjectBySlug } from '@/lib/projects';
-import { DIAGRAM_SLUGS, DOMAINS, DOMAIN_SHAPE, previewImage, primaryDomain, projectDomains, getRepoInfo } from '@/lib/projectMeta';
+import { DIAGRAM_SLUGS, DOMAIN_SHAPE, domainLabels, previewImage, primaryDomain, getRepoInfo } from '@/lib/projectMeta';
 import SystemDiagram from '@/components/diagrams/SystemDiagram';
 import Annot from '@/components/plot/Annot';
 import { projectTitleVT } from '@/lib/vtNames';
@@ -56,15 +56,14 @@ export default async function ProjectPage({ params }: Props) {
   if (!found) notFound();
   const { project, index, total, prev, next } = found;
 
-  const domains = [...projectDomains(project)];
-  const domainLabels = domains.map((d) => DOMAINS.find((x) => x.id === d)?.label).filter(Boolean);
+  const domains = domainLabels(project);
   const repo = getRepoInfo(project.link);
   const caption = activityCaption(project);
   const num = String(index + 1).padStart(2, '0');
 
   const rows: { k: string; v: React.ReactNode }[] = [
     { k: 'YEAR', v: <span className="tabular-nums">{project.year ?? '—'}</span> },
-    { k: 'DOMAIN', v: domainLabels.length ? domainLabels.join(' / ') : '—' },
+    { k: 'DOMAIN', v: domains.length ? domains.join(' / ') : '—' },
     {
       k: 'STACK',
       v: (
@@ -126,8 +125,8 @@ export default async function ProjectPage({ params }: Props) {
             <div className="lg:col-span-7 min-w-0">
               <div className="flex flex-wrap items-center gap-x-3 gap-y-2 font-mono-label text-[10px] text-ink/55 mb-6">
                 <span className="text-ink tabular-nums">{project.year}</span>
-                {domainLabels.length > 0 && <span>·</span>}
-                <span>{domainLabels.join(' / ')}</span>
+                {domains.length > 0 && <span>·</span>}
+                <span>{domains.join(' / ')}</span>
                 {project.deployment_link && <span className="px-1.5 py-0.5 bg-accent text-paper">LIVE</span>}
               </div>
 

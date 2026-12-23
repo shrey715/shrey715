@@ -143,6 +143,7 @@ const TAG_DOMAINS: Record<string, Domain> = {
 };
 
 export function projectDomains(project: Project): Set<Domain> {
+  if (project.domains) return new Set(DOMAINS.filter((d) => project.domains!.includes(d.label)).map((d) => d.id));
   const out = new Set<Domain>();
   for (const t of project.tech) {
     const d = TAG_DOMAINS[t];
@@ -151,11 +152,18 @@ export function projectDomains(project: Project): Set<Domain> {
   return out;
 }
 
+/** The domains to print: the project's own words, or the ones its tags point at. */
+export function domainLabels(project: Project): string[] {
+  const found = projectDomains(project);
+  return project.domains ?? [...found].flatMap((id) => DOMAINS.find((d) => d.id === id)?.label ?? []);
+}
+
 /**
  * The project's main domain: whichever domain most of its tags point at.
  * Ties go to the earlier entry in DOMAINS (AI first). Untagged → systems.
  */
 export function primaryDomain(project: Project): Domain {
+  if (project.domains) return [...projectDomains(project)][0] ?? 'systems';
   const tally = new Map<Domain, number>();
   for (const t of project.tech) {
     const d = TAG_DOMAINS[t];

@@ -12,6 +12,11 @@
       "MCP",
       "Linux"
     ],
+    "domains": [
+      "WEB",
+      "DESIGN",
+      "RICING"
+    ],
     "link": "https://github.com/quick-ricer/quick-ricer",
     "year": "2026",
     "featured": false,

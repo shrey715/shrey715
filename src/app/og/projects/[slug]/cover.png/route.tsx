@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og';
 import { readFile } from 'fs/promises';
 import path from 'path';
 import { getProjects, getProjectBySlug } from '@/lib/projects';
-import { DOMAINS, DOT_COLS, DOT_ROWS, dotPlotCells, projectDomains } from '@/lib/projectMeta';
+import { DOT_COLS, DOT_ROWS, domainLabels, dotPlotCells } from '@/lib/projectMeta';
 
 // Rendered once per project at build time; also works under `output: export`
 // (the folder is literally named cover.png, so the exported file is a .png).
@@ -40,7 +40,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ slug: s
   ]);
 
   const cells = dotPlotCells(project.id, project.activity?.bins);
-  const domains = [...projectDomains(project)].map((d) => DOMAINS.find((x) => x.id === d)?.label).filter(Boolean);
+  const domains = domainLabels(project);
   const num = String(index + 1).padStart(2, '0');
   const cell = 15;
   const gap = 6;

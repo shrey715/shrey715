@@ -2,7 +2,7 @@
   {
     "id": "project-30",
     "title": "quick-ricer",
-    "description": "Design and preview Quickshell widgets for Linux desktops with nothing to install. A browser editor runs real QML through Qt compiled to WebAssembly, with stand-ins for Quickshell's modules, so the battery, music, network and notifications can be changed to see how a widget reacts. Commands a config tries to run are listed and blocked. It comes with a library of 18 original widgets, a VS Code extension that previews beside the code, and an MCP server that lets AI agents design, preview and test widgets.",
+    "description": "Design and preview Quickshell widgets for Linux desktops with nothing to install. A browser editor runs real QML through Qt compiled to WebAssembly, with stand-ins for Quickshell's modules, so the battery, music, network and notifications can be changed to see how a widget reacts. Commands a config tries to run are listed and blocked. It comes with a library of 41 original widgets, a VS Code extension that previews beside the code, and an MCP server that lets AI agents design, preview and test widgets.",
     "tech": [
       "TypeScript",
       "React",
@@ -17,7 +17,7 @@
       "DESIGN",
       "RICING"
     ],
-    "link": "https://github.com/quick-ricer/quick-ricer",
+    "link": "https://github.com/shrey715/quick-ricer",
     "year": "2026",
     "featured": false,
     "deployment_link": "https://quick-ricer.vercel.app"
